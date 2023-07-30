@@ -25,7 +25,7 @@ This doc was divided into parts in order to make lookup easier.
 - Keycloak - Main authentication tools for both front and backend
 - PostgreSQL - Database for each microservice
 
-# CI/CD
+## CI/CD
 - Github Actions - As CI/CD tool
 - Cypress - End-To-End tests
 
