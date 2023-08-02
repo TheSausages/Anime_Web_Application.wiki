@@ -21,3 +21,10 @@ Achievement unlocking (database based rule engine in java):
 - https://www.javadevjournal.com/java/java-rule-engines/
 - https://stackoverflow.com/questions/7294268/database-driven-rule-engines-in-java
 - https://www.drools.org/
+
+
+Achievement idea:
+1. Create annotation that combines entity, and logic that runs a method on database create/update/modification
+2. This logic updates dates + sends a message to achiev service (using sqs to not kill achiev service) with which user saves and what entity is saved (this info is just what table is in the entity annotation)
+3. Achievement service checks rules for a given entity + user, and if yes sends achiev to queue
+Note: Achiev should be only database based (so no code to show which achievs for given entity, so updating is easier)
