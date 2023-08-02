@@ -15,3 +15,9 @@ Achievements using PubSub pattern:
 - https://levelup.gitconnected.com/how-to-send-web-push-notifications-for-free-with-aws-and-without-firebase-19d02eadf1f7
 - https://stackoverflow.com/questions/32642768/rabbitmq-is-it-possible-to-delete-queues-when-they-are-empty
 - https://aws.amazon.com/blogs/mobile/appsync-simple-websocket-api/
+
+Achievement unlocking (database based rule engine in java):
+- https://www.baeldung.com/java-rule-engines
+- https://www.javadevjournal.com/java/java-rule-engines/
+- https://stackoverflow.com/questions/7294268/database-driven-rule-engines-in-java
+- https://www.drools.org/
