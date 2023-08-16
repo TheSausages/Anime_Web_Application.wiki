@@ -7,7 +7,9 @@ As this is a simple web app for learning most common technologies/ideas, a simpl
 On entity update/creation, a CDC message is send to achievement service which runs all the necessary rules for the entity (ex. on post update check nr. of posts for user), and if some achiev is earned, send a message to the user using RabbitMQ.
 
 The services are connected as follows:
-![Anime Web App](![image](https://github.com/TheSausages/Anime_Web_Application/assets/50711105/639836c6-7a4d-4749-83e2-e445d5b67f88))
+<p align="center">
+  <img width="800" height="500" src="https://github.com/TheSausages/Anime_Web_Application/assets/50711105/fe10c153-0c58-4949-a632-a7a762b74913">
+</p>
 
 
 ### Databases
