@@ -6,6 +6,7 @@ This doc was divided into parts in order to make lookup easier.
 
 - Java - Main Language
 - Spring - Main Framework
+  - Spring for Graphql - used to create GraphQl queries for Anilist API
   - Feign Client - used for communication between microservices in the backend 
   - Actuator + Grafana - Used to collect metrics
 - Gradle (with Groovy) - Build Tool
@@ -27,7 +28,7 @@ This doc was divided into parts in order to make lookup easier.
 
 ## CI/CD
 - Github Actions - As CI/CD tool
-- Cypress - End-To-End tests
+- Appium - Automated End-To-End tests
 
 ## Other
 - Stoplight - API Documentation Creation Tool
