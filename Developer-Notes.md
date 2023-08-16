@@ -1,5 +1,10 @@
 Page with notes and links used during developing.
 
+Id for objects are created before persistance
+- https://itnext.io/when-should-you-assign-ids-to-your-entities-ae17454376dd
+- https://www.jpa-buddy.com/blog/the-ultimate-guide-on-client/
+- Generate UUID for entity the moment it's created (see link above) using @GeneratedValue from Hibernate (check for better solution)
+
 API Gateway:
 - https://medium.com/design-microservices-architecture-with-patterns/api-gateway-pattern-8ed0ddfce9df
 - https://spring.io/guides/gs/gateway/
