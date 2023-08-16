@@ -5,6 +5,17 @@ API Gateway:
 - https://spring.io/guides/gs/gateway/
 - https://learn.microsoft.com/en-us/dotnet/architecture/microservices/architect-microservice-container-applications/direct-client-to-microservice-communication-versus-the-api-gateway-pattern
 
+Postgresql CDC for sending to achievement service:
+- https://en.wikipedia.org/wiki/Change_data_capture
+- https://www.codementor.io/@dmitrynarizhnykh/postgresql-change-data-capture-cdc-golang-sample-code-1v85n1hmpg
+- https://gosunaina.medium.com/change-data-capture-cdc-with-embedded-debezium-and-spring-boot-b2db0362ae2e
+- https://spring.io/blog/2020/12/14/case-study-change-data-capture-cdc-analysis-with-cdc-debezium-source-and-analytics-sink-in-real-time
+- https://dzone.com/articles/implementing-the-outbox-pattern
+- https://datacater.io/blog/2021-09-02/postgresql-cdc-complete-guide.html
+- https://github.com/kchenery/sql-scripts/blob/master/Change%20Data%20Capture/CDC%20-%20Add%20new%20columns%20to%20CDC%20capture.sql
+- https://medium.com/@ramesh.esl/change-data-capture-cdc-in-postgresql-7dee2d467d1b
+- https://www.infoq.com/articles/wonders-of-postgres-logical-decoding-messages/
+
 Achievements using PubSub pattern:
 - https://stackoverflow.com/questions/3296147/how-to-build-a-db-based-ruleset-for-web-app-achievement-system
 - https://medium.com/@gottfrois/temporary-queues-with-rabbitmq-using-web-stomp-e98e266d61e1
