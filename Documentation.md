@@ -8,9 +8,8 @@ On entity update/creation, a CDC message is send to achievement service which ru
 
 The services are connected as follows:
 <p align="center">
-  <img width="800" height="500" src="https://github.com/TheSausages/Anime_Web_Application/assets/50711105/0ce4545a-9377-4abb-b6d4-79eb72c5a72b">
+  <img width="800" height="500" src="https://github.com/TheSausages/Anime_Web_Application/assets/50711105/514c0d3d-5672-419f-9e76-928168c7b84b">
 </p>
-
 
 ### Databases
 
