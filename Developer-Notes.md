@@ -32,6 +32,10 @@ Achievements using PubSub pattern:
 - https://stackoverflow.com/questions/32642768/rabbitmq-is-it-possible-to-delete-queues-when-they-are-empty
 - https://aws.amazon.com/blogs/mobile/appsync-simple-websocket-api/
 
+ROUTING KEYS
+- https://www.rabbitmq.com/tutorials/tutorial-four-python.html
+- https://stackoverflow.com/questions/11142071/rabbitmq-selectively-retrieving-messages-from-a-queue
+
 Achievement unlocking (database based rule engine in java):
 - https://www.baeldung.com/java-rule-engines
 - https://www.javadevjournal.com/java/java-rule-engines/
